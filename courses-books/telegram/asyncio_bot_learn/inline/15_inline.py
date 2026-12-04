@@ -6,7 +6,7 @@ from aiogram.filters import CommandStart
 from handlers import common, inline_mode, save_images, save_text
     
 
-bot = Bot('')
+bot = Bot('YOUR_BOT_TOKEN_HERE')
 dp = Dispatcher()
 dp.include_routers(
     save_images.router,

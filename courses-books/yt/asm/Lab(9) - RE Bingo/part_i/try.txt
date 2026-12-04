@@ -1,0 +1,18 @@
+a. "i" for an if statement,
+b. "e" for an if-else statement,
+c. "w" for a do-while loop,
+d. "s" for a switch statement,
+e. "f" for a for loop,
+f. then append "x" if the program symbols are stripped,
+g. then append "o" if the program was compiled with optimizations.
+
+*For example, if the first program is an optimized, stripped for 
+loop,write "fxo".
+
+*When you are confident in your answers, append each of your 
+solutions, in order, separated by and underscore _.
+Solution would be like: wo_wo_wo_wo_wo_wo_wo_wo
+
+
+i_ex_f_wxo_fx_
+

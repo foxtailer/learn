@@ -1,5 +1,251 @@
-qwerty 11111111111111
-preved medved 22222222222222
-33333333333333
-44444444444444
+>> AFD-Pro print out    9-15-2026    24:24
 
+19F5:0100 B94000         MOV    CX,0040
+19F5:0103 BF4002         MOV    DI,0240
+19F5:0106 B040           MOV    AL,40
+19F5:0108 AA             STOSB
+19F5:0109 FEC0           INC    AL
+19F5:010B 49             DEC    CX
+19F5:010C 75FA           JNZ    0108
+19F5:010E 90             NOP
+19F5:010F 90             NOP
+19F5:0110 BA2802         MOV    DX,0228
+19F5:0113 B409           MOV    AH,09
+19F5:0115 CD21           INT    21
+19F5:0117 90             NOP
+19F5:0118 BA1002         MOV    DX,0210
+19F5:011B B40A           MOV    AH,0A
+19F5:011D CD21           INT    21
+19F5:011F 90             NOP
+19F5:0120 90             NOP
+19F5:0121 A01202         MOV    AL,[0212]
+19F5:0124 250F00         AND    AX,000F
+19F5:0127 BB3002         MOV    BX,0230
+19F5:012A 01C3           ADD    BX,AX
+19F5:012C 8A07           MOV    AL,[BX]
+19F5:012E A22202         MOV    [0222],AL
+19F5:0131 90             NOP
+19F5:0132 90             NOP
+19F5:0133 BA2002         MOV    DX,0220
+19F5:0136 B409           MOV    AH,09
+19F5:0138 CD21           INT    21
+19F5:013A 90             NOP
+19F5:013B 90             NOP
+19F5:013C 90             NOP
+19F5:013D 90             NOP
+19F5:013E 90             NOP
+19F5:013F 90             NOP
+19F5:0140 BA2802         MOV    DX,0228
+19F5:0143 B409           MOV    AH,09
+19F5:0145 CD21           INT    21
+19F5:0147 90             NOP
+19F5:0148 BA1002         MOV    DX,0210
+19F5:014B B40A           MOV    AH,0A
+19F5:014D CD21           INT    21
+19F5:014F 90             NOP
+19F5:0150 90             NOP
+19F5:0151 A01202         MOV    AL,[0212]
+19F5:0154 250F00         AND    AX,000F
+19F5:0157 01C0           ADD    AX,AX
+19F5:0159 BB0002         MOV    BX,0200
+19F5:015C 01C3           ADD    BX,AX
+19F5:015E FF27           JMP    [BX]
+19F5:0160 90             NOP
+19F5:0161 90             NOP
+19F5:0162 EBDC           JMP    0140
+19F5:0164 90             NOP
+19F5:0165 90             NOP
+19F5:0166 90             NOP
+19F5:0167 90             NOP
+19F5:0168 B041           MOV    AL,41
+19F5:016A A22202         MOV    [0222],AL
+19F5:016D BA2002         MOV    DX,0220
+19F5:0170 B409           MOV    AH,09
+19F5:0172 CD21           INT    21
+19F5:0174 EBEA           JMP    0160
+19F5:0176 90             NOP
+19F5:0177 90             NOP
+19F5:0178 B045           MOV    AL,45
+19F5:017A A22202         MOV    [0222],AL
+19F5:017D BA2002         MOV    DX,0220
+19F5:0180 B409           MOV    AH,09
+19F5:0182 CD21           INT    21
+19F5:0184 EBDA           JMP    0160
+19F5:0186 90             NOP
+19F5:0187 90             NOP
+19F5:0188 B049           MOV    AL,49
+19F5:018A A22202         MOV    [0222],AL
+19F5:018D BA2002         MOV    DX,0220
+19F5:0190 B409           MOV    AH,09
+19F5:0192 CD21           INT    21
+19F5:0194 EBCA           JMP    0160
+19F5:0196 90             NOP
+19F5:0197 90             NOP
+19F5:0198 B04A           MOV    AL,4A
+19F5:019A A22202         MOV    [0222],AL
+19F5:019D BA2002         MOV    DX,0220
+19F5:01A0 B409           MOV    AH,09
+19F5:01A2 CD21           INT    21
+19F5:01A4 EBBA           JMP    0160
+19F5:01A6 90             NOP
+19F5:01A7 90             NOP
+19F5:01A8 B04F           MOV    AL,4F
+19F5:01AA A22202         MOV    [0222],AL
+19F5:01AD BA2002         MOV    DX,0220
+19F5:01B0 B409           MOV    AH,09
+19F5:01B2 CD21           INT    21
+19F5:01B4 EBAA           JMP    0160
+19F5:01B6 90             NOP
+19F5:01B7 90             NOP
+19F5:01B8 90             NOP
+19F5:01B9 90             NOP
+19F5:01BA 90             NOP
+19F5:01BB 90             NOP
+19F5:01BC 90             NOP
+19F5:01BD 90             NOP
+19F5:01BE 90             NOP
+19F5:01BF 90             NOP
+19F5:01C0 90             NOP
+19F5:01C1 90             NOP
+19F5:01C2 90             NOP
+19F5:01C3 90             NOP
+19F5:01C4 90             NOP
+19F5:01C5 90             NOP
+19F5:01C6 90             NOP
+19F5:01C7 90             NOP
+19F5:01C8 90             NOP
+19F5:01C9 90             NOP
+19F5:01CA 90             NOP
+19F5:01CB 90             NOP
+19F5:01CC 90             NOP
+19F5:01CD 90             NOP
+19F5:01CE 90             NOP
+19F5:01CF 90             NOP
+19F5:01D0 90             NOP
+19F5:01D1 90             NOP
+19F5:01D2 90             NOP
+19F5:01D3 90             NOP
+19F5:01D4 90             NOP
+19F5:01D5 90             NOP
+19F5:01D6 90             NOP
+19F5:01D7 90             NOP
+19F5:01D8 90             NOP
+19F5:01D9 90             NOP
+19F5:01DA 90             NOP
+19F5:01DB 90             NOP
+19F5:01DC 90             NOP
+19F5:01DD 90             NOP
+19F5:01DE 90             NOP
+19F5:01DF 90             NOP
+19F5:01E0 90             NOP
+19F5:01E1 90             NOP
+19F5:01E2 90             NOP
+19F5:01E3 90             NOP
+19F5:01E4 90             NOP
+19F5:01E5 90             NOP
+19F5:01E6 90             NOP
+19F5:01E7 90             NOP
+19F5:01E8 90             NOP
+19F5:01E9 90             NOP
+19F5:01EA 90             NOP
+19F5:01EB 90             NOP
+19F5:01EC 90             NOP
+19F5:01ED 90             NOP
+19F5:01EE 90             NOP
+19F5:01EF 90             NOP
+19F5:01F0 90             NOP
+19F5:01F1 90             NOP
+19F5:01F2 90             NOP
+19F5:01F3 90             NOP
+19F5:01F4 90             NOP
+19F5:01F5 90             NOP
+19F5:01F6 90             NOP
+19F5:01F7 90             NOP
+19F5:01F8 90             NOP
+19F5:01F9 90             NOP
+19F5:01FA 90             NOP
+19F5:01FB 90             NOP
+19F5:01FC 90             NOP
+19F5:01FD 90             NOP
+19F5:01FE 90             NOP
+19F5:01FF 90             NOP
+19F5:0200 680178         PUSH   7801
+19F5:0203 01880198       ADD    [9801+BX+SI],CX
+19F5:0207 01A80100       ADD    [0001+BX+SI],BP
+19F5:020B 0000           ADD    [BX+SI],AL
+19F5:020D 0000           ADD    [BX+SI],AL
+19F5:020F 0005           ADD    [DI],AL
+19F5:0211 0131           ADD    [BX+DI],SI
+19F5:0213 0D0000         OR     AX,0000
+19F5:0216 0000           ADD    [BX+SI],AL
+19F5:0218 0000           ADD    [BX+SI],AL
+19F5:021A 0000           ADD    [BX+SI],AL
+19F5:021C 0000           ADD    [BX+SI],AL
+19F5:021E 0000           ADD    [BX+SI],AL
+19F5:0220 0A3A           OR     BH,[BP+SI]
+19F5:0222 45             INC    BP
+19F5:0223 0D0A24         OR     AX,240A
+19F5:0226 0000           ADD    [BX+SI],AL
+19F5:0228 6B3A24         IMUL   DI,[BP+SI],0024
+19F5:022B 0000           ADD    [BX+SI],AL
+19F5:022D 0000           ADD    [BX+SI],AL
+19F5:022F 004145         ADD    [BX+DI+45],AL
+19F5:0232 49             DEC    CX
+19F5:0233 4A             DEC    DX
+19F5:0234 4F             DEC    DI
+19F5:0235 0000           ADD    [BX+SI],AL
+19F5:0237 0000           ADD    [BX+SI],AL
+19F5:0239 0000           ADD    [BX+SI],AL
+19F5:023B 0000           ADD    [BX+SI],AL
+19F5:023D 0000           ADD    [BX+SI],AL
+19F5:023F 004041         ADD    [BX+SI+41],AL
+19F5:0242 42             INC    DX
+19F5:0243 43             INC    BX
+19F5:0244 44             INC    SP
+19F5:0245 45             INC    BP
+19F5:0246 46             INC    SI
+19F5:0247 47             INC    DI
+19F5:0248 48             DEC    AX
+19F5:0249 49             DEC    CX
+19F5:024A 4A             DEC    DX
+19F5:024B 4B             DEC    BX
+19F5:024C 4C             DEC    SP
+19F5:024D 4D             DEC    BP
+19F5:024E 4E             DEC    SI
+19F5:024F 4F             DEC    DI
+19F5:0250 50             PUSH   AX
+19F5:0251 51             PUSH   CX
+19F5:0252 52             PUSH   DX
+19F5:0253 53             PUSH   BX
+19F5:0254 54             PUSH   SP
+19F5:0255 55             PUSH   BP
+19F5:0256 56             PUSH   SI
+19F5:0257 57             PUSH   DI
+19F5:0258 58             POP    AX
+19F5:0259 59             POP    CX
+19F5:025A 5A             POP    DX
+19F5:025B 5B             POP    BX
+19F5:025C 5C             POP    SP
+19F5:025D 5D             POP    BP
+19F5:025E 5E             POP    SI
+19F5:025F 5F             POP    DI
+19F5:0260 60             PUSHA
+19F5:0261 61             POPA
+19F5:0262 626364         BOUND  SP,[BP+DI+64]
+19F5:0265 65             DB     65
+19F5:0266 66             DB     66
+19F5:0267 67             DB     67
+19F5:0268 68696A         PUSH   6A69
+19F5:026B 6B6C6D6E       IMUL   BP,[SI+6D],006E
+19F5:026F 6F             OUTSW
+19F5:0270 7071           JO     02E3
+19F5:0272 7273           JC     02E7
+19F5:0274 7475           JZ     02EB
+19F5:0276 7677           JNA    02EF
+19F5:0278 7879           JS     02F3
+19F5:027A 7A7B           JP     02F7
+19F5:027C 7C7D           JL     02FB
+19F5:027E 7E7F           JNG    02FF
+
+
+в этой программа создана таблица переходав на кейсы которые выводят гласные но я непонимаю как сделать такую таблицу и как выбирать чтоб по офсету выбирать кейс мы же не знаем адрес метки зарание чтоб его вписть?

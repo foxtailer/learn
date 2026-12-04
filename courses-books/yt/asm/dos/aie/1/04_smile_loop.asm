@@ -10,7 +10,9 @@ Begin:
 
 Next_fase:
     mov [es:di],ax
-    add di,2
+    add di,2  ; AX take 2 bytes in memory
+    inc al
+    inc ah
     
     push ax
     push cx
@@ -25,8 +27,10 @@ Next_fase:
     pop ax
 
     loop Next_fase
-
+    
+    ; read a character from the keyboard buffer -> AL:AH ascii:bios
     mov ah,10h
-    int 16h
+    int 16h 
+
     int 20h
 
